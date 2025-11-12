@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Mesa Redonda</title>
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Hoja de estilos -->
+    <link rel="stylesheet" href="./style.css">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <!-- Icon -->
+    <link rel="icon" href="./img/logo.jpg" type="image/png">
+    <!-- Fuente -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body class="roboto-condensed">
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <header class="separador-navbar sticky-top">
+        <nav class="navbar navbar-expand-xl justify-content-center px-4">
+            <div class="container-fluid">
+
+                <!-- LOGO PRINCIPAL -->
+                <a href="index.html">
+                    <img src="img/logo.jpg" class="logo">
+                    <span class="tituloheader mx-2">La Mesa Redonda</span>
+                </a>
+                    
+                <!-- BOTÓN PARA MENU DE DISPOSITIVOS MÓVILES -->
+                <nav class="navbar custom-toggler">
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </nav>
+
+                <!-- LINKS DEL MENÚ -->
+            <div class="collapse navbar-collapse justify-content-center my-2" id="menu">
+                <ul class="navbar-nav nav nav-pills">
+                    <li class="nav-item mx-3">
+                        <a class="nav-link" href="#banner">Inicio</a>
+                    </li>
+                    <li class="nav-item mx-3">
+                        <a class="nav-link" href="#nuestro-sabor">Nuestro Sabor</a>
+                    </li>
+                    <li class="nav-item mx-3">
+                        <a class="nav-link" href="#eventos">Eventos</a>
+                    </li>
+                    <li class="nav-item mx-3">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- BOTÓN COTIZAR POR WHATSAPP A LA DERECHA -->
+            <div class="d-none d-xl-block btn-whatsapp">
+                <a href="https://wa.me/524741287884?text=Hola%20quiero%20cotizar%20un%20servicio" target="_blank" class="btn px-3 py-2">
+                    <strong>Cotizar por WhatsApp</strong>
+                    <i class="fa-brands fa-whatsapp me-2" style="font-size: 18px;"></i>
+                </a>
+            </div>
+
+            </div>  
+        </nav>
+    </header>
+
+    <!-- BANNER -->
+    <section class="banner d-flex align-items-center justify-content-center text-center text-white" id="banner">
+        <div class="banner-content limite-texto">
+            <h1 class="fw-bold">La Mesa Redonda</h1>
+            <p class="mb-4">El auténtico sabor de los Altos de Jalisco en tu evento. Catering de tacos de Lechón un Simbolo de Lagos de Moreno.</p>
+            <!-- BOTÓN COTIZAR POR WHATSAPP -->
+            <div class=" btn-whatsapp btn-banner d-flex justify-content-center">
+                <a href="https://wa.me/524741287884?text=Hola%20quiero%20cotizar%20un%20servicio" target="_blank" class="btn px-3 py-2">
+                    <strong>Contactar por WhatsApp</strong>
+                    <i class="fa-brands fa-whatsapp me-2" style="font-size: 18px;"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- NUESTRO SABOR -->
+    <section id="nuestro-sabor">
+        <div class="cointainer mt-5">
+            <div class="row text-center limite-texto">
+                <h2 class="my-4">Tacos de Lechón con Nuestra Salsa Especial</h2>
+                <p>Nos especializamos exclusivamente en tacos de lechón, preparados con la receta tradicional 
+                    de la familia y una salsa que no encontrarás en ningún otro lugar. Un
+                    sabor único para un evento inolvidable.</p>
+            </div>
+            <div class="row mx-5 px-5 my-5">
+                <div class="col-md-4 mb-3">
+                    <div class="card text-center">
+                        <div class="card-body">
+                            <i class="fa-solid fa-cow mb-2"></i>
+                            <h5 class="card-title">Lechón de Calidad Superior</h5>
+                            <p class="card-text">Seleccionamos el mejor lechón para asegurar una carne jugosa, tierna y llena de sabor.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="card text-center">
+                        <div class="card-body">
+                            <i class="fa-solid fa-fire mb-2"></i>
+                            <h5 class="card-title">Salsa Secreta de la Casa</h5>
+                            <p class="card-text">Nuestra salsa especial es el complemento perfecto, una receta familiar que realiza el sabor.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="card text-center">
+                        <div class="card-body">
+                            <i class="fa-solid fa-people-roof mb-2"></i>
+                            <h5 class="card-title">Servicio para Todo Evento</h5>
+                            <p class="card-text">Llevamos la expriencia de La Mesa Redonda a tus fiestas, bodas y reuniones corporativas.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EVENTOS -->
+    <section id="eventos">
+        <div class="cointainer mt-5">
+            <div class="row text-center limite-texto">
+                <h2 class="my-4">Momentos innolvidables</h2>
+                <p>Hemos tenido el placer de ser parte de celebraciones memorables, llevando el auténtico sabor
+                    de nuestros tacos de lechón a cada uno.</p>
+            </div>
+            <div class="row mx-5 px-5 my-5">
+                <div class="col-md-4 mb-3">
+                    <div class="card-custom text-white" style="background-image: url('./img/evento1.jpg');">
+                        <div class="card-content text-start">
+                            <h5 class="fw-bold mb-1">Fiestas de Agosto</h5>
+                            <p class="small mb-0">Lagos de Moreno</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="card-custom text-white" style="background-image: url('./img/evento2.jpg');">
+                        <div class="card-content text-start">
+                            <h5 class="fw-bold mb-1">Fiestas de Agosto</h5>
+                            <p class="small mb-0">Lagos de Moreno</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="card-custom text-white" style="background-image: url('./img/evento3.jpg');">
+                        <div class="card-content text-start">
+                            <h5 class="fw-bold mb-1">Fiestas de Agosto</h5>
+                            <p class="small mb-0">Lagos de Moreno</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto">
+        <div class="cointainer contacto my-5">
+            <div class="row p-5">
+                <div class="col-md-6">
+                    <h4>¿Listo para el mejor taco de lechón de tu vida?</h4>
+                    <p>Contactános por WhatsApp para una cotización. 
+                        ¡Hagamos de tu fiesta un evento delicioso e inolvidable!</p>
+                </div>
+                <div class="col-md-6">
+                    <div class="banner-content limite-texto mt-5">
+                        <!-- BOTÓN COTIZAR POR WHATSAPP -->
+                        <div class=" btn-whatsapp d-flex justify-content-center">
+                            <a href="https://wa.me/524741287884?text=Hola%20quiero%20cotizar%20un%20servicio" target="_blank" class="btn px-3 py-2">
+                                <i class="fa-brands fa-whatsapp me-2" style="font-size: 18px;"></i>
+                                <strong>Enviar Mensaje por WhatsApp</strong>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="footer">
+        <div class="cointainer">
+            <div class="row text-center">
+                <!-- LOGO PRINCIPAL -->
+                <a href="index.html">
+                    <img src="img/logo.jpg" class="logo">
+                    <span class="tituloheader mx-2">La Mesa Redonda</span>
+                </a>
+                <div class=" d-flex justify-content-center gap-3 my-3">
+                    <i class="fa-brands fa-instagram fa mx-2"></i>
+                    <i class="fa-brands fa-facebook-f fa mx-2"></i>
+                    <i class="fa-brands fa-tiktok fa mx-2"></i>
+                    <i class="fa-brands fa-youtube fa mx-2"></i>
+                </div>
+                <p>Un símbolo de Lagos de Moreno, Jalisco.</p>
+                <p>© 2025 La Mesa Redonda. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
